@@ -1,3 +1,4 @@
 Index of design and reference materials for the JUICY project.
 
-[google.com](Hardware Reference Manuals)
+# Table of Contents
+1. [www.google.com](Hardware Reference Manuals)
