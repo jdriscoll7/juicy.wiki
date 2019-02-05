@@ -1,4 +1,5 @@
 # Contents
+1. [Accelerometer Documents](https://github.com/jwd0023/juicy/wiki/Hardware-Reference-Manuals#accelerometer-documents)
 
 ## Accelerometer Documents
 1. [Reference Manual](https://cdn.sparkfun.com/assets/learn_tutorials/5/5/0/MPU9250REV1.0.pdf)
