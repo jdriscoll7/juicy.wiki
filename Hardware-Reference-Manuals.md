@@ -9,3 +9,6 @@
 
 ### Communication Interfaces
 1. [Pi I2C Setup](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi)
+
+## Raspberry Pi Documentation
+1. [Pi GPIO Pinout](https://www.element14.com/community/servlet/JiveServlet/previewBody/73950-102-12-339300/pi3_gpio.png)
