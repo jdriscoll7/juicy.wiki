@@ -6,3 +6,6 @@
 2. [Register Map](https://cdn.sparkfun.com/assets/learn_tutorials/5/5/0/MPU-9250-Register-Map.pdf)
 3. [Pin Diagram](https://cdn.sparkfun.com/datasheets/Sensors/IMU/SparkFun_MPU-9250_Breakout.pdf)
 4. [Hook-up Tutorial/Example](https://media.digikey.com/pdf/Data%20Sheets/Sparkfun%20PDFs/MPU-9250_HookupGuide_Web.pdf)
+
+### Communication Interfaces
+1. [Pi I2C Setup](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi)
