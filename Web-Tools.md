@@ -3,4 +3,4 @@
 2. [Example Implementation](https://www.raspberrypi-spy.co.uk/2015/06/basic-temperature-logging-to-the-internet-with-raspberry-pi/)
 
 # Web configuration interface
-[PHP Control (for config)](https://www.instructables.com/id/Simple-and-intuitive-web-interface-for-your-Raspbe/)
+1. [PHP Control (for config)](https://www.instructables.com/id/Simple-and-intuitive-web-interface-for-your-Raspbe/)
