@@ -5,3 +5,7 @@
 
 ## Web configuration interface
 1. [PHP Control (for config)](https://www.instructables.com/id/Simple-and-intuitive-web-interface-for-your-Raspbe/)
+
+## Twilio (call/text sending)
+1. [Twilio](https://www.twilio.com/)
+2. [Microsoft guide](https://docs.microsoft.com/en-us/azure/partner-twilio-python-how-to-use-voice-sms)
