@@ -9,3 +9,6 @@
 ## Twilio (call/text sending)
 1. [Twilio](https://www.twilio.com/)
 2. [Microsoft guide](https://docs.microsoft.com/en-us/azure/partner-twilio-python-how-to-use-voice-sms)
+
+## Pushetta (notifications via applications)
+1. [Pushetta](http://www.pushetta.com/)
