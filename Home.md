@@ -5,3 +5,8 @@ Index of design and reference materials for the JUICY project. Refer to the side
 )
 
 2. [Phase 1](https://docs.google.com/presentation/d/1FtR1SmsBmfbDX7AMOQY14vyrNmI_swxMKuhROxM4Kss/edit#slide=id.p)
+
+
+
+# Class documents
+1. [Teammate Evaluation Form](https://drive.google.com/file/d/1pkYGsEtQ3VLbhi6JDIhu7dvGdf4aaK2Y/view?usp=sharing)
