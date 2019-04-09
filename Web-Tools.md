@@ -1,7 +1,9 @@
 ## Data logging tools
-1. [Thingspeak](https://thingspeak.com/channels/753579)
-2. [Example Implementation](https://www.raspberrypi-spy.co.uk/2015/06/basic-temperature-logging-to-the-internet-with-raspberry-pi/)
-3. [Similar Alarm System](https://hackernoon.com/building-a-security-alarm-using-raspberry-pi-725a18f42e84)
+1. [ThingSpeak](https://thingspeak.com/channels/753579)
+
+###
+- [Example Implementation](https://www.raspberrypi-spy.co.uk/2015/06/basic-temperature-logging-to-the-internet-with-raspberry-pi/)
+- [Similar Alarm System](https://hackernoon.com/building-a-security-alarm-using-raspberry-pi-725a18f42e84)
 
 ## Web configuration interface
 1. [PHP Control (for config)](https://www.instructables.com/id/Simple-and-intuitive-web-interface-for-your-Raspbe/)
