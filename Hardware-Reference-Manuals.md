@@ -14,3 +14,4 @@
 ## Raspberry Pi Documentation
 1. [Pi GPIO Pinout](https://www.element14.com/community/servlet/JiveServlet/previewBody/73950-102-12-339300/pi3_gpio.png)
 2. [Descriptive PI GPIO Pin Layout](https://pinout.xyz/pinout/pin5_gpio3)
+3. [Running Scripts at Startup](https://www.dexterindustries.com/howto/run-a-program-on-your-raspberry-pi-at-startup/)
