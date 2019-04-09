@@ -1,6 +1,5 @@
 ## Data logging tools
 1. [ThingSpeak](https://thingspeak.com/channels/753579)
-
 ###
 - [Example Implementation](https://www.raspberrypi-spy.co.uk/2015/06/basic-temperature-logging-to-the-internet-with-raspberry-pi/)
 - [Similar Alarm System](https://hackernoon.com/building-a-security-alarm-using-raspberry-pi-725a18f42e84)
