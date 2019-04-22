@@ -6,6 +6,7 @@ Index of design and reference materials for the JUICY project. Refer to the side
 
 2. [Phase 1](https://docs.google.com/presentation/d/1FtR1SmsBmfbDX7AMOQY14vyrNmI_swxMKuhROxM4Kss/edit#slide=id.p)
 
+3. [Final](https://docs.google.com/presentation/d/16pZc0aoW0nW5VmmSe6cmWGl89tdpzrroFYcU626W96c/edit?usp=sharing)
 
 
 # Class documents
